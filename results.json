@@ -1,0 +1,38 @@
+{
+  "sandbox_create_wall_s": 0.963,
+  "write_wall_s": 0.977,
+  "run_wall_s": 1.289,
+  "terminate_wall_s": 0.438,
+  "model_calls": 0,
+  "inner": {
+    "mutants": 48,
+    "wrong_mutants": 46,
+    "correct_mutants": 2,
+    "verifiers": {
+      "exit_code_only": {
+        "false_accept": 46,
+        "false_accept_rate_of_wrong": 1.0,
+        "false_reject": 0,
+        "wall_s_all_mutants": 0.0001
+      },
+      "3_examples": {
+        "false_accept": 6,
+        "false_accept_rate_of_wrong": 0.1304,
+        "false_reject": 0,
+        "wall_s_all_mutants": 0.0002
+      },
+      "12_unit_tests": {
+        "false_accept": 1,
+        "false_accept_rate_of_wrong": 0.0217,
+        "false_reject": 0,
+        "wall_s_all_mutants": 0.0002
+      },
+      "200_property_cases": {
+        "false_accept": 0,
+        "false_accept_rate_of_wrong": 0.0,
+        "false_reject": 0,
+        "wall_s_all_mutants": 0.0007
+      }
+    }
+  }
+}
